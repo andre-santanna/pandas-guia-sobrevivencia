@@ -61,7 +61,7 @@ Ela permite trabalhar com dados de forma semelhante a planilhas (Excel) ou tabel
 ## 🚀 Como executar
 
 1. Clone ou baixe este repositório.
-2. Abra o arquivo `.py` / notebook no **Google Colab** ou em seu ambiente Python local.
+2. Abra o notebook no **Google Colab** ou em seu ambiente Python local.
 3. Para a seção de séries temporais que utiliza o dataset `alucar.csv`, basta fazer o upload do arquivo na raiz do ambiente (ex.: `/content/alucar.csv` no Colab).
 
 ### 📦 Principais bibliotecas utilizadas
